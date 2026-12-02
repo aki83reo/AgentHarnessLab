@@ -1,0 +1,23 @@
+---
+description: Simple, readable Python development
+alwaysApply: true
+---
+
+# Coding Guidelines
+
+- Write simple, readable Python that is easy to understand and debug.
+- Prefer straightforward functions, loops and conditions.
+- Avoid unnecessary helper functions for trivial operations.
+- Create shared functions only for meaningful repeated logic.
+- Avoid unnecessary classes, inheritance, wrappers and design patterns.
+- Do not overengineer for hypothetical future requirements.
+- Use meaningful variable and function names.
+- Keep comments concise and explain why, not obvious operations.
+- Preserve necessary validation, security controls and error handling.
+- Tools should retrieve evidence, not perform investigation reasoning.
+- Introduce intelligence only where reasoning or judgment is required.
+- Implement only the requested changes.
+- Never proceed to the next development layer without explicit approval.
+- Run relevant tests after every implementation.
+
+Prioritize readability over reducing line count.

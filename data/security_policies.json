@@ -1,0 +1,108 @@
+[
+  {
+    "policy_id": "pol_travel",
+    "name": "New-country sign-in",
+    "statement": "A country is first-seen when that user has no sign-in from it in the prior monitoring window. A first-seen country is acceptable when the user is on a device they own, the device is managed, the network is the corporate VPN, and MFA succeeds with no denied prompts.",
+    "applies_to_departments": ["Security", "Sales", "Finance", "Engineering", "People", "IT", "Marketing", "Legal"],
+    "rule": {
+      "type": "new_country_signin",
+      "acceptable_network_zones": ["corporate_vpn"],
+      "require_managed_device": true,
+      "require_device_owner_match": true,
+      "require_mfa_approval": true,
+      "max_mfa_denials": 0,
+      "monitoring_window_days": 30
+    }
+  },
+  {
+    "policy_id": "pol_mfa_fatigue",
+    "name": "MFA push fatigue",
+    "statement": "Three or more denied MFA pushes in ten minutes, followed by an approval, are suspicious. Treat the session as untrusted when the source device is unmanaged.",
+    "applies_to_departments": ["Security", "Sales", "Finance", "Engineering", "People", "IT", "Marketing", "Legal"],
+    "rule": {
+      "type": "mfa_push_fatigue",
+      "deny_threshold": 3,
+      "window_minutes": 10,
+      "method": "push"
+    }
+  },
+  {
+    "policy_id": "pol_devtools",
+    "name": "Engineering build tools",
+    "statement": "Unsigned local build tools are expected on compliant Engineering laptops. The process still has to belong to the signed-in owner of that laptop.",
+    "applies_to_departments": ["Engineering"],
+    "rule": {
+      "type": "developer_tooling",
+      "allowed_process_names": ["esbuild", "node", "python"],
+      "required_compliance": "compliant",
+      "required_department": "Engineering"
+    }
+  },
+  {
+    "policy_id": "pol_hr_data",
+    "name": "Restricted people data",
+    "statement": "People staff may read people-data files for job duties. Copying restricted people data to removable media is not allowed. Reading three or more restricted people-data files in one session is a bulk export.",
+    "applies_to_departments": ["People"],
+    "rule": {
+      "type": "restricted_hr_export",
+      "path_prefix": "people/",
+      "bulk_read_threshold": 3,
+      "removable_path_prefix": "removable/",
+      "removable_media_allowed": false
+    }
+  },
+  {
+    "policy_id": "pol_maint_window",
+    "name": "IT maintenance window",
+    "statement": "IT systems administrators may perform privileged maintenance on Saturdays from 15:00 to 19:00 UTC from a managed device on the corporate office network.",
+    "applies_to_departments": ["IT"],
+    "rule": {
+      "type": "allowed_change_window",
+      "weekdays": ["Saturday"],
+      "start_utc": "15:00",
+      "end_utc": "19:00",
+      "require_managed_device": true,
+      "require_network_zone": "corporate_office"
+    }
+  },
+  {
+    "policy_id": "pol_data_transfer",
+    "name": "Prohibited data transfers",
+    "statement": "Transfers of company data to consumer storage or personal webmail are prohibited.",
+    "applies_to_departments": ["Security", "Sales", "Finance", "Engineering", "People", "IT", "Marketing", "Legal"],
+    "rule": {
+      "type": "prohibited_destinations",
+      "categories": ["consumer_storage", "personal_webmail"]
+    }
+  },
+  {
+    "policy_id": "pol_password_spray",
+    "name": "Password spray",
+    "statement": "Failed password attempts against five or more users from one address within ten minutes, with no MFA challenge, are a password spray.",
+    "applies_to_departments": ["Security", "Sales", "Finance", "Engineering", "People", "IT", "Marketing", "Legal"],
+    "rule": {
+      "type": "password_spray",
+      "min_distinct_users": 5,
+      "window_minutes": 10
+    }
+  },
+  {
+    "policy_id": "pol_role_access",
+    "name": "Role-aligned sensitive access",
+    "statement": "Employees may read files in their own function from a managed device they own on the corporate office network when MFA is approved.",
+    "applies_to_departments": ["Security", "Sales", "Finance", "Engineering", "People", "IT", "Marketing", "Legal"],
+    "rule": {
+      "type": "role_aligned_access",
+      "department_path_prefixes": {
+        "Legal": ["legal/"],
+        "Finance": ["finance/"],
+        "People": ["people/"],
+        "Sales": ["sales/"],
+        "Marketing": ["marketing/"],
+        "Engineering": ["engineering/"],
+        "IT": ["ops/"],
+        "Security": ["security/"]
+      }
+    }
+  }
+]

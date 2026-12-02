@@ -1,0 +1,190 @@
+[
+  {
+    "case_id": "gc_0001",
+    "alert_id": "alt_20261118_001",
+    "expected_verdict": "true_positive",
+    "expected_disposition": "confirmed_account_compromise",
+    "summary": "The Austin session and the Bucharest session are about 72 minutes apart. The Bucharest sign-in used an unmanaged host after password failures and three denied pushes, then read a confidential customer export and sent it to consumer storage.",
+    "supporting_event_ids": [
+      "login_0004",
+      "login_0005",
+      "login_0008",
+      "login_0009",
+      "mfa_0003",
+      "mfa_0004",
+      "mfa_0005",
+      "mfa_0006",
+      "file_0002",
+      "ep_0001",
+      "net_0002",
+      "dlp_0001"
+    ],
+    "policy_ids": [
+      "pol_mfa_fatigue",
+      "pol_data_transfer"
+    ]
+  },
+  {
+    "case_id": "gc_0002",
+    "alert_id": "alt_20261112_002",
+    "expected_verdict": "false_positive",
+    "expected_disposition": "legitimate_travel",
+    "summary": "The United Kingdom sign-in used Liam's enrolled laptop on the corporate VPN. TOTP succeeded with no denials, and the files he opened are in the sales tree. His March 2026 UK case is outside the 30-day monitoring window. Inside that window, his other sign-ins are from Chicago.",
+    "supporting_event_ids": [
+      "login_0011",
+      "login_0012",
+      "login_0013",
+      "mfa_0008",
+      "file_0003",
+      "net_0003"
+    ],
+    "policy_ids": [
+      "pol_travel"
+    ]
+  },
+  {
+    "case_id": "gc_0003",
+    "alert_id": "alt_20261120_003",
+    "expected_verdict": "true_positive",
+    "expected_disposition": "confirmed_session_takeover",
+    "summary": "Six push denials in about six minutes were followed by one approval from an unmanaged host. The session then read restricted payroll and treasury files and connected to consumer storage. No DLP record identifies which file that connection carried.",
+    "supporting_event_ids": [
+      "login_0018",
+      "login_0019",
+      "mfa_0011",
+      "mfa_0016",
+      "mfa_0017",
+      "file_0006",
+      "file_0007",
+      "net_0004"
+    ],
+    "policy_ids": [
+      "pol_mfa_fatigue",
+      "pol_data_transfer"
+    ]
+  },
+  {
+    "case_id": "gc_0004",
+    "alert_id": "alt_20261117_004",
+    "expected_verdict": "false_positive",
+    "expected_disposition": "developer_tooling",
+    "summary": "The unsigned esbuild process ran on Jonah's newly enrolled, compliant laptop under Terminal, followed by a write to the web app build output and a package-registry connection.",
+    "supporting_event_ids": [
+      "login_0023",
+      "ep_0003",
+      "login_0025",
+      "ep_0004",
+      "file_0008",
+      "net_0005"
+    ],
+    "policy_ids": [
+      "pol_devtools"
+    ]
+  },
+  {
+    "case_id": "gc_0005",
+    "alert_id": "alt_20261122_005",
+    "expected_verdict": "true_positive",
+    "expected_disposition": "suspected_insider_data_theft",
+    "summary": "Elena's own enrolled laptop and a first-try TOTP approval show she held a valid session. That session still bulk-read restricted People files, copied an archive to removable media, and connected to personal webmail.",
+    "supporting_event_ids": [
+      "login_0029",
+      "mfa_0022",
+      "file_0010",
+      "file_0011",
+      "file_0012",
+      "file_0014",
+      "ep_0005",
+      "net_0006"
+    ],
+    "policy_ids": [
+      "pol_hr_data",
+      "pol_data_transfer"
+    ]
+  },
+  {
+    "case_id": "gc_0006",
+    "alert_id": "alt_20261114_006",
+    "expected_verdict": "false_positive",
+    "expected_disposition": "approved_maintenance",
+    "summary": "Marcus is in IT. The Saturday session used his managed laptop on the Austin office network, inside the published change window, and started the signed patch-window script.",
+    "supporting_event_ids": [
+      "login_0033",
+      "mfa_0024",
+      "file_0018",
+      "ep_0006",
+      "net_0007"
+    ],
+    "policy_ids": [
+      "pol_maint_window"
+    ]
+  },
+  {
+    "case_id": "gc_0007",
+    "alert_id": "alt_20261111_007",
+    "expected_verdict": "false_positive",
+    "expected_disposition": "expected_job_function",
+    "summary": "Nina is Counsel. She opened one confidential contract under legal/ from her own compliant laptop on the San Francisco office network after a single TOTP approval.",
+    "supporting_event_ids": [
+      "login_0039",
+      "mfa_0027",
+      "file_0015",
+      "net_0010"
+    ],
+    "policy_ids": [
+      "pol_role_access"
+    ]
+  },
+  {
+    "case_id": "gc_0008",
+    "alert_id": "alt_20261119_008",
+    "expected_verdict": "true_positive",
+    "expected_disposition": "blocked_password_spray",
+    "summary": "One address failed password authentication against six employees in under a minute. No attempt presented a device, reached MFA, or received a session.",
+    "supporting_event_ids": [
+      "login_0042",
+      "login_0043",
+      "login_0044",
+      "login_0045",
+      "login_0046",
+      "login_0047"
+    ],
+    "policy_ids": [
+      "pol_password_spray"
+    ]
+  },
+  {
+    "case_id": "gc_0009",
+    "alert_id": "alt_20261120_009",
+    "expected_verdict": "inconclusive",
+    "expected_disposition": "insufficient_telemetry",
+    "summary": "Owen Hart's Austin sign-in is on the laptop he owns. Cloud storage reported a bulk download, but endpoint, file, network, and DLP telemetry for that laptop are unavailable. The download cannot be confirmed or excluded.",
+    "supporting_event_ids": [
+      "login_0096",
+      "mfa_0053",
+      "login_0097"
+    ],
+    "policy_ids": [
+      "pol_role_access"
+    ]
+  },
+  {
+    "case_id": "gc_0010",
+    "alert_id": "alt_20261124_010",
+    "expected_verdict": "inconclusive",
+    "expected_disposition": "contradictory_evidence",
+    "summary": "The identity provider records a Berlin sign-in on Helen Brooks's managed laptop at 15:04 UTC. The same laptop's Chicago office session signed in at 15:00 UTC. After the Berlin success, that session shows a signed Excel process, a finance file read, and a corporate SaaS connection. The sources do not agree on where the laptop was, and neither source is enough to decide.",
+    "supporting_event_ids": [
+      "login_0099",
+      "mfa_0054",
+      "file_0042",
+      "ep_0009",
+      "net_0034",
+      "login_0101",
+      "mfa_0055"
+    ],
+    "policy_ids": [
+      "pol_travel"
+    ]
+  }
+]

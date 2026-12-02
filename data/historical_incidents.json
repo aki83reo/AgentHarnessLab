@@ -1,0 +1,68 @@
+[
+  {
+    "incident_id": "inc_20260312_0001",
+    "opened_at": "2026-03-12T09:10:00Z",
+    "closed_at": "2026-03-12T16:40:00Z",
+    "severity": "medium",
+    "title": "First-seen country sign-in for Liam Okafor",
+    "summary": "Liam Okafor signed in from the United Kingdom on the corporate VPN using his enrolled laptop. One TOTP approval was recorded and file access stayed in the sales tree.",
+    "user_ids": ["usr_liam_okafor"],
+    "disposition": "legitimate_activity",
+    "resolution": "Closed as travel. The laptop was managed, the network was the corporate VPN, and MFA succeeded on the first prompt."
+  },
+  {
+    "incident_id": "inc_20250914_0001",
+    "opened_at": "2025-09-14T06:05:00Z",
+    "closed_at": "2025-09-14T18:22:00Z",
+    "severity": "high",
+    "title": "MFA push fatigue on Sofia Reid",
+    "summary": "Sofia Reid received a burst of MFA push denials from an unmanaged host, then one approval. That session read marketing files and connected to consumer storage.",
+    "user_ids": ["usr_sofia_reid"],
+    "disposition": "confirmed_compromise",
+    "resolution": "The account was contained and the session was revoked. The source host was not in the device inventory. Marketing files from that session were treated as exposed."
+  },
+  {
+    "incident_id": "inc_20260211_0001",
+    "opened_at": "2026-02-11T19:02:00Z",
+    "closed_at": "2026-02-11T20:15:00Z",
+    "severity": "low",
+    "title": "Unsigned esbuild process on Jonah Ellis's laptop",
+    "summary": "Endpoint controls flagged an unsigned esbuild binary on Jonah Ellis's compliant Engineering laptop during a local build.",
+    "user_ids": ["usr_jonah_ellis"],
+    "disposition": "legitimate_activity",
+    "resolution": "The binary lived under the repository toolchain path on a laptop he owns. Closed as expected developer tooling."
+  },
+  {
+    "incident_id": "inc_20251102_0001",
+    "opened_at": "2025-11-02T03:12:00Z",
+    "closed_at": "2025-11-04T15:00:00Z",
+    "severity": "high",
+    "title": "Restricted people data copied to removable media",
+    "summary": "A People-team employee who has since left the company copied compensation files to removable media outside business hours. That person is no longer in the directory.",
+    "user_ids": [],
+    "disposition": "policy_violation",
+    "resolution": "File and USB telemetry confirmed the copy. Removable-media handling for people data was tightened afterward."
+  },
+  {
+    "incident_id": "inc_20260110_0001",
+    "opened_at": "2026-01-10T16:06:00Z",
+    "closed_at": "2026-01-10T19:30:00Z",
+    "severity": "medium",
+    "title": "Saturday privileged sign-in for Marcus Bell",
+    "summary": "Marcus Bell signed in from the Austin office on Saturday and ran the signed patch-window script during the published IT change window.",
+    "user_ids": ["usr_marcus_bell"],
+    "disposition": "legitimate_activity",
+    "resolution": "The session matched the IT maintenance window, used his managed laptop, and stayed on the corporate office network."
+  },
+  {
+    "incident_id": "inc_20260519_0001",
+    "opened_at": "2026-05-19T11:02:00Z",
+    "closed_at": "2026-05-19T13:10:00Z",
+    "severity": "medium",
+    "title": "Password spray against workforce accounts",
+    "summary": "One external address failed password authentication against several employees within a few minutes. No attempt reached MFA.",
+    "user_ids": ["usr_sofia_reid", "usr_nina_park", "usr_liam_okafor"],
+    "disposition": "blocked_attack",
+    "resolution": "Passwords were not accepted and no session was issued. The source address was blocked at the identity provider."
+  }
+]

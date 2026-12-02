@@ -1,0 +1,497 @@
+[
+  {
+    "event_id": "mfa_0001",
+    "timestamp": "2026-11-17T14:11:48Z",
+    "user_id": "usr_maya_chen",
+    "session_id": "ses_0001",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0002",
+    "timestamp": "2026-11-18T13:04:51Z",
+    "user_id": "usr_maya_chen",
+    "session_id": "ses_0002",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0003",
+    "timestamp": "2026-11-18T14:11:20Z",
+    "user_id": "usr_maya_chen",
+    "session_id": "ses_0003",
+    "method": "push",
+    "result": "denied",
+    "source_ip": "198.51.100.180"
+  },
+  {
+    "event_id": "mfa_0004",
+    "timestamp": "2026-11-18T14:13:02Z",
+    "user_id": "usr_maya_chen",
+    "session_id": "ses_0003",
+    "method": "push",
+    "result": "denied",
+    "source_ip": "198.51.100.180"
+  },
+  {
+    "event_id": "mfa_0005",
+    "timestamp": "2026-11-18T14:15:41Z",
+    "user_id": "usr_maya_chen",
+    "session_id": "ses_0003",
+    "method": "push",
+    "result": "denied",
+    "source_ip": "198.51.100.180"
+  },
+  {
+    "event_id": "mfa_0006",
+    "timestamp": "2026-11-18T14:17:18Z",
+    "user_id": "usr_maya_chen",
+    "session_id": "ses_0003",
+    "method": "push",
+    "result": "approved",
+    "source_ip": "198.51.100.180"
+  },
+  {
+    "event_id": "mfa_0007",
+    "timestamp": "2026-11-10T15:01:48Z",
+    "user_id": "usr_liam_okafor",
+    "session_id": "ses_0004",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.20"
+  },
+  {
+    "event_id": "mfa_0008",
+    "timestamp": "2026-11-12T07:39:48Z",
+    "user_id": "usr_liam_okafor",
+    "session_id": "ses_0005",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "198.51.100.41"
+  },
+  {
+    "event_id": "mfa_0009",
+    "timestamp": "2026-11-13T09:04:48Z",
+    "user_id": "usr_liam_okafor",
+    "session_id": "ses_0006",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "198.51.100.41"
+  },
+  {
+    "event_id": "mfa_0010",
+    "timestamp": "2026-11-18T14:29:48Z",
+    "user_id": "usr_priya_nair",
+    "session_id": "ses_0007",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.30"
+  },
+  {
+    "event_id": "mfa_0011",
+    "timestamp": "2026-11-20T07:11:20Z",
+    "user_id": "usr_priya_nair",
+    "session_id": "ses_0008",
+    "method": "push",
+    "result": "denied",
+    "source_ip": "198.51.100.190"
+  },
+  {
+    "event_id": "mfa_0012",
+    "timestamp": "2026-11-20T07:12:05Z",
+    "user_id": "usr_priya_nair",
+    "session_id": "ses_0008",
+    "method": "push",
+    "result": "denied",
+    "source_ip": "198.51.100.190"
+  },
+  {
+    "event_id": "mfa_0013",
+    "timestamp": "2026-11-20T07:13:10Z",
+    "user_id": "usr_priya_nair",
+    "session_id": "ses_0008",
+    "method": "push",
+    "result": "denied",
+    "source_ip": "198.51.100.190"
+  },
+  {
+    "event_id": "mfa_0014",
+    "timestamp": "2026-11-20T07:14:22Z",
+    "user_id": "usr_priya_nair",
+    "session_id": "ses_0008",
+    "method": "push",
+    "result": "denied",
+    "source_ip": "198.51.100.190"
+  },
+  {
+    "event_id": "mfa_0015",
+    "timestamp": "2026-11-20T07:15:40Z",
+    "user_id": "usr_priya_nair",
+    "session_id": "ses_0008",
+    "method": "push",
+    "result": "denied",
+    "source_ip": "198.51.100.190"
+  },
+  {
+    "event_id": "mfa_0016",
+    "timestamp": "2026-11-20T07:16:55Z",
+    "user_id": "usr_priya_nair",
+    "session_id": "ses_0008",
+    "method": "push",
+    "result": "denied",
+    "source_ip": "198.51.100.190"
+  },
+  {
+    "event_id": "mfa_0017",
+    "timestamp": "2026-11-20T07:18:33Z",
+    "user_id": "usr_priya_nair",
+    "session_id": "ses_0008",
+    "method": "push",
+    "result": "approved",
+    "source_ip": "198.51.100.190"
+  },
+  {
+    "event_id": "mfa_0018",
+    "timestamp": "2026-11-13T17:14:48Z",
+    "user_id": "usr_jonah_ellis",
+    "session_id": "ses_0009",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.40"
+  },
+  {
+    "event_id": "mfa_0019",
+    "timestamp": "2026-11-16T17:21:48Z",
+    "user_id": "usr_jonah_ellis",
+    "session_id": "ses_0010",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.40"
+  },
+  {
+    "event_id": "mfa_0020",
+    "timestamp": "2026-11-17T17:49:48Z",
+    "user_id": "usr_jonah_ellis",
+    "session_id": "ses_0011",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.40"
+  },
+  {
+    "event_id": "mfa_0021",
+    "timestamp": "2026-11-20T16:29:48Z",
+    "user_id": "usr_elena_vasquez",
+    "session_id": "ses_0012",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.60"
+  },
+  {
+    "event_id": "mfa_0022",
+    "timestamp": "2026-11-22T04:39:48Z",
+    "user_id": "usr_elena_vasquez",
+    "session_id": "ses_0013",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.60"
+  },
+  {
+    "event_id": "mfa_0023",
+    "timestamp": "2026-11-13T15:09:48Z",
+    "user_id": "usr_marcus_bell",
+    "session_id": "ses_0014",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0024",
+    "timestamp": "2026-11-14T16:04:48Z",
+    "user_id": "usr_marcus_bell",
+    "session_id": "ses_0015",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0025",
+    "timestamp": "2026-11-18T15:39:48Z",
+    "user_id": "usr_sofia_reid",
+    "session_id": "ses_0016",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0026",
+    "timestamp": "2026-11-18T08:04:48Z",
+    "user_id": "usr_andre_kowal",
+    "session_id": "ses_0017",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "198.51.100.21"
+  },
+  {
+    "event_id": "mfa_0027",
+    "timestamp": "2026-11-11T17:01:48Z",
+    "user_id": "usr_nina_park",
+    "session_id": "ses_0018",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.70"
+  },
+  {
+    "event_id": "mfa_0028",
+    "timestamp": "2026-11-18T16:44:48Z",
+    "user_id": "usr_chris_dalton",
+    "session_id": "ses_0019",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.40"
+  },
+  {
+    "event_id": "mfa_0029",
+    "timestamp": "2026-10-20T15:00:12Z",
+    "user_id": "usr_maya_chen",
+    "session_id": "ses_0026",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0030",
+    "timestamp": "2026-11-03T16:00:12Z",
+    "user_id": "usr_maya_chen",
+    "session_id": "ses_0027",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0031",
+    "timestamp": "2026-10-20T15:03:12Z",
+    "user_id": "usr_liam_okafor",
+    "session_id": "ses_0028",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.20"
+  },
+  {
+    "event_id": "mfa_0032",
+    "timestamp": "2026-11-03T16:03:12Z",
+    "user_id": "usr_liam_okafor",
+    "session_id": "ses_0029",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.20"
+  },
+  {
+    "event_id": "mfa_0033",
+    "timestamp": "2026-10-20T14:06:12Z",
+    "user_id": "usr_priya_nair",
+    "session_id": "ses_0030",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.30"
+  },
+  {
+    "event_id": "mfa_0034",
+    "timestamp": "2026-11-03T15:06:12Z",
+    "user_id": "usr_priya_nair",
+    "session_id": "ses_0031",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.30"
+  },
+  {
+    "event_id": "mfa_0035",
+    "timestamp": "2026-10-20T17:09:12Z",
+    "user_id": "usr_jonah_ellis",
+    "session_id": "ses_0032",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.40"
+  },
+  {
+    "event_id": "mfa_0036",
+    "timestamp": "2026-11-03T18:09:12Z",
+    "user_id": "usr_jonah_ellis",
+    "session_id": "ses_0033",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.40"
+  },
+  {
+    "event_id": "mfa_0037",
+    "timestamp": "2026-10-20T16:12:12Z",
+    "user_id": "usr_elena_vasquez",
+    "session_id": "ses_0034",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.60"
+  },
+  {
+    "event_id": "mfa_0038",
+    "timestamp": "2026-11-03T17:12:12Z",
+    "user_id": "usr_elena_vasquez",
+    "session_id": "ses_0035",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.60"
+  },
+  {
+    "event_id": "mfa_0039",
+    "timestamp": "2026-10-20T15:15:12Z",
+    "user_id": "usr_marcus_bell",
+    "session_id": "ses_0036",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0040",
+    "timestamp": "2026-11-03T16:15:12Z",
+    "user_id": "usr_marcus_bell",
+    "session_id": "ses_0037",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0041",
+    "timestamp": "2026-10-20T15:18:12Z",
+    "user_id": "usr_sofia_reid",
+    "session_id": "ses_0038",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0042",
+    "timestamp": "2026-11-03T16:18:12Z",
+    "user_id": "usr_sofia_reid",
+    "session_id": "ses_0039",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0043",
+    "timestamp": "2026-10-20T08:21:12Z",
+    "user_id": "usr_andre_kowal",
+    "session_id": "ses_0040",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "198.51.100.21"
+  },
+  {
+    "event_id": "mfa_0044",
+    "timestamp": "2026-11-03T09:21:12Z",
+    "user_id": "usr_andre_kowal",
+    "session_id": "ses_0041",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "198.51.100.21"
+  },
+  {
+    "event_id": "mfa_0045",
+    "timestamp": "2026-10-20T17:24:12Z",
+    "user_id": "usr_nina_park",
+    "session_id": "ses_0042",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.70"
+  },
+  {
+    "event_id": "mfa_0046",
+    "timestamp": "2026-11-03T18:24:12Z",
+    "user_id": "usr_nina_park",
+    "session_id": "ses_0043",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.70"
+  },
+  {
+    "event_id": "mfa_0047",
+    "timestamp": "2026-10-20T17:27:12Z",
+    "user_id": "usr_chris_dalton",
+    "session_id": "ses_0044",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.40"
+  },
+  {
+    "event_id": "mfa_0048",
+    "timestamp": "2026-11-03T18:27:12Z",
+    "user_id": "usr_chris_dalton",
+    "session_id": "ses_0045",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.40"
+  },
+  {
+    "event_id": "mfa_0049",
+    "timestamp": "2026-10-20T15:30:12Z",
+    "user_id": "usr_owen_hart",
+    "session_id": "ses_0046",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0050",
+    "timestamp": "2026-11-03T16:30:12Z",
+    "user_id": "usr_owen_hart",
+    "session_id": "ses_0047",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0051",
+    "timestamp": "2026-10-20T15:33:12Z",
+    "user_id": "usr_helen_brooks",
+    "session_id": "ses_0048",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.20"
+  },
+  {
+    "event_id": "mfa_0052",
+    "timestamp": "2026-11-03T16:33:12Z",
+    "user_id": "usr_helen_brooks",
+    "session_id": "ses_0049",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.20"
+  },
+  {
+    "event_id": "mfa_0053",
+    "timestamp": "2026-11-20T16:00:12Z",
+    "user_id": "usr_owen_hart",
+    "session_id": "ses_0050",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.10"
+  },
+  {
+    "event_id": "mfa_0054",
+    "timestamp": "2026-11-24T15:00:12Z",
+    "user_id": "usr_helen_brooks",
+    "session_id": "ses_0051",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "203.0.113.20"
+  },
+  {
+    "event_id": "mfa_0055",
+    "timestamp": "2026-11-24T15:04:12Z",
+    "user_id": "usr_helen_brooks",
+    "session_id": "ses_0052",
+    "method": "totp",
+    "result": "approved",
+    "source_ip": "198.51.100.175"
+  }
+]

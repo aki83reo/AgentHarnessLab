@@ -1,0 +1,317 @@
+[
+  {
+    "device_id": "dev_maya_mbp",
+    "hostname": "AUS-LPT-MCHEN",
+    "owner_user_id": "usr_maya_chen",
+    "platform": "macOS",
+    "os_version": "15.1",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2024-02-01T15:00:00Z",
+    "last_seen": "2026-11-18T13:40:00Z",
+    "registered_city": "Austin",
+    "registered_country": "US"
+  },
+  {
+    "device_id": "dev_0001",
+    "hostname": "DESKTOP-7QK2LM",
+    "owner_user_id": null,
+    "platform": "Windows",
+    "os_version": "11",
+    "device_type": "laptop",
+    "management_state": "unmanaged",
+    "compliance_status": "unmanaged",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2026-11-18T14:02:12Z",
+    "last_seen": "2026-11-18T14:36:00Z",
+    "registered_city": null,
+    "registered_country": null
+  },
+  {
+    "device_id": "dev_liam_mbp",
+    "hostname": "CHI-LPT-LOKAFOR",
+    "owner_user_id": "usr_liam_okafor",
+    "platform": "macOS",
+    "os_version": "15.1",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2023-05-01T15:00:00Z",
+    "last_seen": "2026-11-13T10:30:00Z",
+    "registered_city": "Chicago",
+    "registered_country": "US"
+  },
+  {
+    "device_id": "dev_priya_mbp",
+    "hostname": "NYC-LPT-PNAIR",
+    "owner_user_id": "usr_priya_nair",
+    "platform": "macOS",
+    "os_version": "14.6",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2022-08-01T15:00:00Z",
+    "last_seen": "2026-11-18T15:30:00Z",
+    "registered_city": "New York",
+    "registered_country": "US"
+  },
+  {
+    "device_id": "dev_0002",
+    "hostname": "DESKTOP-4NXP2A",
+    "owner_user_id": null,
+    "platform": "Windows",
+    "os_version": "11",
+    "device_type": "laptop",
+    "management_state": "unmanaged",
+    "compliance_status": "unmanaged",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2026-11-20T07:11:02Z",
+    "last_seen": "2026-11-20T07:30:00Z",
+    "registered_city": null,
+    "registered_country": null
+  },
+  {
+    "device_id": "dev_0003",
+    "hostname": "SEA-LPT-JELLIS-1",
+    "owner_user_id": "usr_jonah_ellis",
+    "platform": "macOS",
+    "os_version": "14.5",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2023-06-12T17:00:00Z",
+    "last_seen": "2026-11-13T18:00:00Z",
+    "registered_city": "Seattle",
+    "registered_country": "US"
+  },
+  {
+    "device_id": "dev_0004",
+    "hostname": "SEA-LPT-JELLIS-2",
+    "owner_user_id": "usr_jonah_ellis",
+    "platform": "macOS",
+    "os_version": "15.1",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2026-11-16T17:00:00Z",
+    "last_seen": "2026-11-17T18:20:00Z",
+    "registered_city": "Seattle",
+    "registered_country": "US"
+  },
+  {
+    "device_id": "dev_elena_mbp",
+    "hostname": "DEN-LPT-EVASQUEZ",
+    "owner_user_id": "usr_elena_vasquez",
+    "platform": "macOS",
+    "os_version": "15.0",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2021-03-01T16:00:00Z",
+    "last_seen": "2026-11-22T05:10:00Z",
+    "registered_city": "Denver",
+    "registered_country": "US"
+  },
+  {
+    "device_id": "dev_marcus_mbp",
+    "hostname": "AUS-LPT-MBELL",
+    "owner_user_id": "usr_marcus_bell",
+    "platform": "macOS",
+    "os_version": "15.1",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2019-01-15T15:00:00Z",
+    "last_seen": "2026-11-14T16:30:00Z",
+    "registered_city": "Austin",
+    "registered_country": "US"
+  },
+  {
+    "device_id": "dev_sofia_mbp",
+    "hostname": "AUS-LPT-SREID",
+    "owner_user_id": "usr_sofia_reid",
+    "platform": "macOS",
+    "os_version": "15.1",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2024-02-20T15:00:00Z",
+    "last_seen": "2026-11-18T16:30:00Z",
+    "registered_city": "Austin",
+    "registered_country": "US"
+  },
+  {
+    "device_id": "dev_andre_mbp",
+    "hostname": "KRK-LPT-AKOWAL",
+    "owner_user_id": "usr_andre_kowal",
+    "platform": "macOS",
+    "os_version": "15.1",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2025-08-04T08:00:00Z",
+    "last_seen": "2026-11-18T09:00:00Z",
+    "registered_city": "Krakow",
+    "registered_country": "PL"
+  },
+  {
+    "device_id": "dev_nina_mbp",
+    "hostname": "SFO-LPT-NPARK",
+    "owner_user_id": "usr_nina_park",
+    "platform": "macOS",
+    "os_version": "15.1",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2021-08-01T17:00:00Z",
+    "last_seen": "2026-11-11T18:00:00Z",
+    "registered_city": "San Francisco",
+    "registered_country": "US"
+  },
+  {
+    "device_id": "dev_chris_mbp",
+    "hostname": "SEA-LPT-CDALTON",
+    "owner_user_id": "usr_chris_dalton",
+    "platform": "macOS",
+    "os_version": "15.1",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2017-01-09T16:00:00Z",
+    "last_seen": "2026-11-18T17:40:00Z",
+    "registered_city": "Seattle",
+    "registered_country": "US"
+  },
+  {
+    "device_id": "dev_owen_mbp",
+    "hostname": "AUS-LPT-OHART",
+    "owner_user_id": "usr_owen_hart",
+    "platform": "macOS",
+    "os_version": "15.1",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "unavailable",
+      "file": "unavailable",
+      "network": "unavailable",
+      "dlp": "unavailable"
+    },
+    "first_seen": "2026-10-20T15:30:00Z",
+    "last_seen": "2026-11-20T16:00:24Z",
+    "registered_city": "Austin",
+    "registered_country": "US"
+  },
+  {
+    "device_id": "dev_helen_mbp",
+    "hostname": "CHI-LPT-HBROOKS",
+    "owner_user_id": "usr_helen_brooks",
+    "platform": "macOS",
+    "os_version": "15.1",
+    "device_type": "laptop",
+    "management_state": "managed",
+    "compliance_status": "compliant",
+    "telemetry": {
+      "identity": "available",
+      "endpoint": "available",
+      "file": "available",
+      "network": "available",
+      "dlp": "available"
+    },
+    "first_seen": "2026-10-20T15:33:00Z",
+    "last_seen": "2026-11-24T15:25:00Z",
+    "registered_city": "Chicago",
+    "registered_country": "US"
+  }
+]

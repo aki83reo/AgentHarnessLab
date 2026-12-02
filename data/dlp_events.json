@@ -1,0 +1,15 @@
+[
+  {
+    "event_id": "dlp_0001",
+    "timestamp": "2026-11-18T14:32:05Z",
+    "user_id": "usr_maya_chen",
+    "device_id": "dev_0001",
+    "session_id": "ses_0003",
+    "network_event_id": "net_0002",
+    "source_file_event_ids": ["file_0002"],
+    "transferred_file_path": "customers/customer_export.csv",
+    "data_classification": "confidential",
+    "destination_domain": "storage.example",
+    "transfer_status": "completed"
+  }
+]

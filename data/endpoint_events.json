@@ -1,0 +1,110 @@
+[
+  {
+    "event_id": "ep_0001",
+    "timestamp": "2026-11-18T14:28:00Z",
+    "device_id": "dev_0001",
+    "user_id": "usr_maya_chen",
+    "session_id": "ses_0003",
+    "action": "process_start",
+    "process_name": "7z",
+    "parent_process": "explorer",
+    "target": "customers/customer_export.zip",
+    "signed": false
+  },
+  {
+    "event_id": "ep_0002",
+    "timestamp": "2026-11-20T07:22:00Z",
+    "device_id": "dev_0002",
+    "user_id": "usr_priya_nair",
+    "session_id": "ses_0008",
+    "action": "process_start",
+    "process_name": "chrome",
+    "parent_process": "explorer",
+    "target": "finance/payroll/payroll_2026-11.xlsx",
+    "signed": true
+  },
+  {
+    "event_id": "ep_0003",
+    "timestamp": "2026-11-16T17:23:30Z",
+    "device_id": "dev_0004",
+    "user_id": "usr_jonah_ellis",
+    "session_id": "ses_0010",
+    "action": "mdm_enroll",
+    "process_name": "mdm-agent",
+    "parent_process": "launchd",
+    "target": "device_enrollment",
+    "signed": true
+  },
+  {
+    "event_id": "ep_0004",
+    "timestamp": "2026-11-17T18:04:12Z",
+    "device_id": "dev_0004",
+    "user_id": "usr_jonah_ellis",
+    "session_id": "ses_0011",
+    "action": "process_start",
+    "process_name": "esbuild",
+    "parent_process": "Terminal",
+    "target": "engineering/northwind-web/node_modules/esbuild/bin/esbuild",
+    "signed": false
+  },
+  {
+    "event_id": "ep_0005",
+    "timestamp": "2026-11-22T04:48:00Z",
+    "device_id": "dev_elena_mbp",
+    "user_id": "usr_elena_vasquez",
+    "session_id": "ses_0013",
+    "action": "usb_mount",
+    "process_name": null,
+    "parent_process": null,
+    "target": "USB DISK",
+    "signed": null
+  },
+  {
+    "event_id": "ep_0006",
+    "timestamp": "2026-11-14T16:08:00Z",
+    "device_id": "dev_marcus_mbp",
+    "user_id": "usr_marcus_bell",
+    "session_id": "ses_0015",
+    "action": "script_execution",
+    "process_name": "powershell",
+    "parent_process": "mmc",
+    "target": "ops/scripts/patch-window.ps1",
+    "signed": true
+  },
+  {
+    "event_id": "ep_0007",
+    "timestamp": "2026-11-18T15:55:00Z",
+    "device_id": "dev_sofia_mbp",
+    "user_id": "usr_sofia_reid",
+    "session_id": "ses_0016",
+    "action": "process_start",
+    "process_name": "Mail",
+    "parent_process": "launchd",
+    "target": "mailbox",
+    "signed": true
+  },
+  {
+    "event_id": "ep_0008",
+    "timestamp": "2026-11-18T08:20:00Z",
+    "device_id": "dev_andre_mbp",
+    "user_id": "usr_andre_kowal",
+    "session_id": "ses_0017",
+    "action": "process_start",
+    "process_name": "code",
+    "parent_process": "launchd",
+    "target": "engineering/vendor-portal",
+    "signed": true
+  },
+  {
+    "event_id": "ep_0009",
+    "timestamp": "2026-11-24T15:06:00Z",
+    "device_id": "dev_helen_mbp",
+    "user_id": "usr_helen_brooks",
+    "session_id": "ses_0051",
+    "action": "process_start",
+    "process_name": "Microsoft Excel",
+    "parent_process": "Finder",
+    "target": "finance/close/weekly_status.xlsx",
+    "signed": true
+  }
+]

@@ -1,0 +1,13 @@
+[project]
+name = "agentharneslab"
+version = "0.1.0"
+description = "A layered lab for agent harness engineering, starting from a SOC investigation dataset."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=2.10,<3",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
