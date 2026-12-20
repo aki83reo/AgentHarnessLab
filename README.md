@@ -59,3 +59,10 @@ pytest
 Northwind is fictional. Mailboxes use `@northwind.example`. Every IP address is in an RFC 5737 documentation range (`192.0.2.0/24`, `198.51.100.0/24`, or `203.0.113.0/24`). Nothing here is a procedure for attacking a real environment.
 
 The open queue has ten alerts. Four are true positives, four are false positives, and two are inconclusive, scored only in the golden file. Andre Kowal and Chris Dalton have no open alert. Sofia Reid's ordinary week, plus sampled weekday activity for the directory, gives the queue normal activity to compare against.
+
+
+## Work with me
+
+Building an AI agent with MCP tools? I offer 1:1 AI security reviews and Agentic AI mentoring on weekends (IST):
+
+**[Book a session on Topmate](https://topmate.io/ashis_deb)** — agent threat modelling, MCP tool permissions, prompt-injection defence, and GenAI/AI-security interview prep.
